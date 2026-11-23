@@ -1,4 +1,4 @@
-                           ## **SARTHI - JOB WEBSITE** ##
+                           ## **SARTHI - JOB WEBSITE ** ##
 # Note - Hey hi before you start take a look at my live project:- 
  note = it is same website but due to issue with uv and venv less time i have to merge main code with python code and deploy it on render  and front end (full deploy on netlify ) using another platform from netlify either you eliminate me or not but thank you i've learn alot again thanks!
 * front end sarthi  live link -https://chimerical-brioche-00e5c0.netlify.app/
